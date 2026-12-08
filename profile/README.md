@@ -1,7 +1,8 @@
 # PicStar Software OPC
 
-[![Web Portal](https://img.shields.io/badge/Web-picstar--social.web.app-FFCA28?logo=firebase&logoColor=black)](https://picstar-social.web.app)
-[![Location](https://img.shields.io/badge/Based%20in-City%20of%20Las%20Pi%C3%B1as%2C%20PH-0038A8)](https://github.com/PicStarOPC)
+[![Google Play](https://img.shields.io/badge/Google_Play-PicStar-414141?style=flat&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.picstar.app)
+[![Web Portal](https://img.shields.io/badge/Web-picstar--social.web.app-FFCA28?style=flat&logo=firebase&logoColor=black)](https://picstar-social.web.app)
+[![Location](https://img.shields.io/badge/Based_in-Las_Pinas_PH-0038A8?style=flat)](https://github.com/PicStarOPC)
 
 **Filipino-made, community-powered social media & discovery platform.**  
 Discover what's happening around you. Share what you want the community to discover. Get noticed through community support.
@@ -32,6 +33,7 @@ Unlike traditional social media platforms that primarily prioritize content from
 - **SEC Registration No.:** `2026010231520-05` *(Registered January 3, 2026)*
 - **Location:** City of Las Piñas, National Capital Region (NCR), Philippines
 - **Website:** [picstar-social.web.app](https://picstar-social.web.app)
+- **Google Play:** [PicStar on Google Play](https://play.google.com/store/apps/details?id=com.picstar.app)
 
 ---
 
